@@ -1,4 +1,35 @@
 document.addEventListener('DOMContentLoaded', () => {
+  // Light / Dark Mode Theme Toggle
+  const themeToggle = document.getElementById('themeToggle');
+  const themeColorMeta = document.getElementById('themeColorMeta');
+
+  const applyTheme = (theme) => {
+    const isLight = theme === 'light';
+    document.documentElement.setAttribute('data-theme', isLight ? 'light' : 'dark');
+    if (themeColorMeta) {
+      themeColorMeta.setAttribute('content', isLight ? '#f8fafc' : '#040611');
+    }
+    if (themeToggle) {
+      themeToggle.setAttribute('aria-label', isLight ? 'Alternar para modo escuro' : 'Alternar para modo claro');
+      themeToggle.setAttribute('aria-pressed', String(isLight));
+      themeToggle.title = isLight ? 'Mudar para modo escuro' : 'Mudar para modo claro';
+    }
+  };
+
+  const initialTheme = document.documentElement.getAttribute('data-theme') === 'light' ? 'light' : 'dark';
+  applyTheme(initialTheme);
+
+  if (themeToggle) {
+    themeToggle.addEventListener('click', () => {
+      const current = document.documentElement.getAttribute('data-theme') === 'light' ? 'light' : 'dark';
+      const next = current === 'light' ? 'dark' : 'light';
+      applyTheme(next);
+      try {
+        localStorage.setItem('wdtech-theme', next);
+      } catch (e) {}
+    });
+  }
+
   // Mobile menu toggle
   const menuToggle = document.getElementById('menuToggle');
   const mobileNav = document.getElementById('mobileNav');

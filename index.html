@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="theme-color" content="#040611" />
+  <meta name="theme-color" content="#040611" id="themeColorMeta" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="WDTECH" />
@@ -13,13 +13,23 @@
   <meta property="og:title" content="WDTECH — A tecnologia em suas mãos | ERP Pronto para IBS/CBS" />
   <meta property="og:description" content="Softwares ERP completos para empresas, prontos para IBS/CBS e com integração às máquinas de cartão POS: financeiro, emissão fiscal, estoque, PDV e agendamento de visita." />
   <meta property="og:url" content="https://denneritba.github.io/wdtech-site/" />
-  <meta property="og:image" content="https://denneritba.github.io/wdtech-site/assets/logo-wdtech.jpg" />
-  <link rel="icon" type="image/png" href="assets/logo-wdtech-icon.png" />
-  <link rel="apple-touch-icon" href="assets/logo-wdtech-icon.png" />
+  <meta property="og:image" content="https://denneritba.github.io/wdtech-site/assets/logo-wdtech.jpg?v=3" />
+  <link rel="icon" type="image/jpeg" href="assets/logo-wdtech-icon.jpg?v=3" />
+  <link rel="apple-touch-icon" href="assets/logo-wdtech-icon.jpg?v=3" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=2" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('wdtech-theme');
+        if (saved === 'light' || saved === 'dark') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css?v=3" />
 </head>
 <body>
   <!-- Ambient Background Glow -->
@@ -30,7 +40,7 @@
   <header class="header" id="top">
     <div class="container header__inner">
       <a href="#top" class="brand" aria-label="WDTECH — Início">
-        <img src="assets/logo-wdtech-icon.png" alt="Ícone WDTECH" class="brand__icon" />
+        <img src="assets/logo-wdtech-icon.jpg?v=3" alt="Logo WDTECH" class="brand__icon" />
         <div class="brand__text">
           <span class="brand__name">WDTECH</span>
           <span class="brand__tagline">A tecnologia em suas mãos</span>
@@ -46,6 +56,21 @@
       </nav>
 
       <div class="header__actions">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="themeToggle"
+          aria-label="Alternar para modo claro"
+          title="Alternar modo claro / escuro"
+        >
+          <svg class="theme-toggle__sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path stroke-linecap="round" d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41" />
+          </svg>
+          <svg class="theme-toggle__moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z" />
+          </svg>
+        </button>
         <a href="#agendar" class="btn btn--brand btn--sm">
           Agendar Visita
         </a>
@@ -130,10 +155,9 @@
 
         <div class="hero__visual">
           <div class="logo-showcase">
-            <div class="logo-showcase__ring" aria-hidden="true"></div>
             <img
-              src="assets/logo-wdtech.jpg"
-              alt="Logo principal WDTECH — A tecnologia em suas mãos"
+              src="assets/logo-wdtech.jpg?v=3"
+              alt="Logo oficial WDTECH — A tecnologia em suas mãos"
               class="logo-showcase__img"
             />
           </div>
@@ -492,7 +516,7 @@
           </div>
 
           <div class="cta-banner__badge">
-            <img src="assets/logo-wd-erp.jpg" alt="WD ERP — A tecnologia em suas mãos" class="cta-banner__erp-logo" />
+            <img src="assets/logo-wdtech.jpg?v=3" alt="Logo oficial WDTECH — A tecnologia em suas mãos" class="cta-banner__erp-logo" />
           </div>
         </div>
       </div>
@@ -503,7 +527,7 @@
   <footer class="footer">
     <div class="container footer__inner">
       <div class="footer__brand">
-        <img src="assets/logo-wdtech-icon.png" alt="WDTECH" class="brand__icon brand__icon--sm" />
+        <img src="assets/logo-wdtech-icon.jpg?v=3" alt="WDTECH" class="brand__icon brand__icon--sm" />
         <div>
           <strong>WDTECH</strong> — A tecnologia em suas mãos
         </div>
@@ -541,6 +565,6 @@
     </div>
   </div>
 
-  <script src="script.js?v=2"></script>
+  <script src="script.js?v=3"></script>
 </body>
 </html>
