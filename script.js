@@ -62,7 +62,7 @@ document.addEventListener('DOMContentLoaded', () => {
   };
 
   document.querySelectorAll('.photo-card[data-lightbox]').forEach((card) => {
-    card.addEventListener('click', () => {
+    const openCardLightbox = () => {
       const src = card.getAttribute('data-lightbox');
       const caption = card.getAttribute('data-caption') || '';
       const imgEl = card.querySelector('img');
@@ -75,6 +75,14 @@ document.addEventListener('DOMContentLoaded', () => {
       lightbox.classList.add('is-open');
       lightbox.setAttribute('aria-hidden', 'false');
       document.body.style.overflow = 'hidden';
+    };
+
+    card.addEventListener('click', openCardLightbox);
+    card.addEventListener('keydown', (event) => {
+      if (event.key === 'Enter' || event.key === ' ') {
+        event.preventDefault();
+        openCardLightbox();
+      }
     });
   });
 
@@ -150,12 +158,14 @@ document.addEventListener('DOMContentLoaded', () => {
   };
 
   if (visitForm) {
-    // Clear invalid state as user edits fields
+    // Clear invalid state as user edits or selects fields
     visitForm.querySelectorAll('.form-control').forEach((field) => {
-      field.addEventListener('input', () => {
+      const clearInvalid = () => {
         field.classList.remove('is-invalid');
         if (visitFeedback) visitFeedback.textContent = '';
-      });
+      };
+      field.addEventListener('input', clearInvalid);
+      field.addEventListener('change', clearInvalid);
     });
 
     visitForm.addEventListener('submit', (event) => {
@@ -189,6 +199,24 @@ document.addEventListener('DOMContentLoaded', () => {
           visitFeedback.textContent = 'Por favor, preencha todos os campos obrigatórios destacados acima.';
         }
         firstInvalid.focus();
+        return;
+      }
+
+      if (telefoneEl && telefoneEl.value.replace(/\D/g, '').length < 10) {
+        telefoneEl.classList.add('is-invalid');
+        if (visitFeedback) {
+          visitFeedback.textContent = 'Por favor, informe um WhatsApp ou telefone válido com DDD.';
+        }
+        telefoneEl.focus();
+        return;
+      }
+
+      if (dataEl && visitDataInput && visitDataInput.min && dataEl.value < visitDataInput.min) {
+        dataEl.classList.add('is-invalid');
+        if (visitFeedback) {
+          visitFeedback.textContent = 'Por favor, escolha uma data a partir de hoje.';
+        }
+        dataEl.focus();
         return;
       }
 
