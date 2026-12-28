@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#040611" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="WDTECH" />
+  <title>WDTECH — A tecnologia em suas mãos | Software ERP para Empresas</title>
+  <meta name="description" content="WDTECH — A tecnologia em suas mãos. Softwares ERP completos para empresas: gestão financeira, emissão fiscal, controle de estoque, PDV e suporte dedicado." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="WDTECH — A tecnologia em suas mãos" />
+  <meta property="og:description" content="Softwares ERP completos para empresas: gestão financeira, emissão fiscal, controle de estoque, PDV e agendamento de visita pelo WhatsApp." />
+  <meta property="og:url" content="https://denneritba.github.io/wdtech-site/" />
+  <meta property="og:image" content="https://denneritba.github.io/wdtech-site/assets/logo-wdtech.jpg" />
+  <link rel="icon" type="image/png" href="assets/logo-wdtech-icon.png" />
+  <link rel="apple-touch-icon" href="assets/logo-wdtech-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ambient Background Glow -->
+  <div class="bg-orb bg-orb--cyan" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb--purple" aria-hidden="true"></div>
+
+  <!-- Header -->
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a href="#top" class="brand" aria-label="WDTECH — Início">
+        <img src="assets/logo-wdtech-icon.png" alt="Ícone WDTECH" class="brand__icon" />
+        <div class="brand__text">
+          <span class="brand__name">WDTECH</span>
+          <span class="brand__tagline">A tecnologia em suas mãos</span>
+        </div>
+      </a>
+
+      <nav class="nav" aria-label="Navegação principal">
+        <a href="#inicio" class="nav__link">Início</a>
+        <a href="#servicos" class="nav__link">Serviços</a>
+        <a href="#fotos" class="nav__link">Fotos</a>
+        <a href="#agendar" class="nav__link">Agendar Visita</a>
+        <a href="#contato" class="nav__link">Contato</a>
+      </nav>
+
+      <div class="header__actions">
+        <a
+          href="https://wa.me/5534999732722?text=Ol%C3%A1!%20Gostaria%20de%20conhecer%20os%20sistemas%20ERP%20da%20WDTECH."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn--whatsapp btn--sm"
+        >
+          <svg class="icon-wa" viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="currentColor" d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.86 11.86 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.18-3.47-8.42ZM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.73.98 1-3.64-.23-.37a9.85 9.85 0 0 1-1.52-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.89 7c0 5.45-4.44 9.87-9.91 9.87Zm5.42-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.64-2.05-.17-.3-.02-.46.13-.61.13-.13.3-.35.44-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.87 1.22 3.07.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.08 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/>
+          </svg>
+          <span>WhatsApp</span>
+        </a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-nav" id="mobileNav">
+      <a href="#inicio" class="mobile-nav__link">Início</a>
+      <a href="#servicos" class="mobile-nav__link">Serviços</a>
+      <a href="#fotos" class="mobile-nav__link">Fotos</a>
+      <a href="#agendar" class="mobile-nav__link">Agendar Visita</a>
+      <a href="#contato" class="mobile-nav__link">Contato</a>
+      <a
+        href="https://wa.me/5534999732722?text=Ol%C3%A1!%20Gostaria%20de%20conhecer%20os%20sistemas%20ERP%20da%20WDTECH."
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn btn--whatsapp"
+      >
+        Falar no WhatsApp — (34) 99973-2722
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <div class="badge">
+            <span class="badge__dot"></span>
+            <span>Softwares ERP para Empresas</span>
+          </div>
+
+          <h1 class="hero__title">
+            <span class="gradient-text">WDTECH</span>
+            <span class="hero__subtitle">A tecnologia em suas mãos</span>
+          </h1>
+
+          <p class="hero__description">
+            Simplifique a gestão da sua empresa com soluções ERP completas, rápidas e seguras.
+            Integre financeiro, emissão fiscal, estoque e vendas em um único sistema feito para impulsionar o seu crescimento.
+          </p>
+
+          <div class="hero__cta">
+            <a
+              href="https://wa.me/5534999732722?text=Ol%C3%A1!%20Quero%20solicitar%20uma%20demonstra%C3%A7%C3%A3o%20do%20sistema%20ERP%20da%20WDTECH."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--whatsapp btn--lg"
+            >
+              <svg class="icon-wa" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="currentColor" d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.86 11.86 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.18-3.47-8.42ZM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.73.98 1-3.64-.23-.37a9.85 9.85 0 0 1-1.52-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.89 7c0 5.45-4.44 9.87-9.91 9.87Zm5.42-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.64-2.05-.17-.3-.02-.46.13-.61.13-.13.3-.35.44-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.87 1.22 3.07.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.08 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/>
+              </svg>
+              <span>Solicitar Demonstração</span>
+            </a>
+
+            <a href="#agendar" class="btn btn--ghost btn--lg">
+              Agendar uma Visita
+            </a>
+          </div>
+
+          <div class="hero__highlights">
+            <div class="highlight-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+              <span>Gestão 100% integrada</span>
+            </div>
+            <div class="highlight-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+              <span>Emissão fiscal rápida</span>
+            </div>
+            <div class="highlight-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+              <span>Suporte direto e humano</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <div class="logo-showcase">
+            <div class="logo-showcase__ring" aria-hidden="true"></div>
+            <img
+              src="assets/logo-wdtech.jpg"
+              alt="Logo principal WDTECH — A tecnologia em suas mãos"
+              class="logo-showcase__img"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section" id="servicos">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__eyebrow">Nossos Serviços</span>
+          <h2 class="section__title">Tudo o que sua empresa precisa em um só ERP</h2>
+          <p class="section__subtitle">
+            Desenvolvemos e implantamos sistemas sob medida para dar controle total sobre cada setor do seu negócio.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 13.125C3 12.504 3.504 12 4.125 12h2.25c.621 0 1.125.504 1.125 1.125v6.75C7.5 20.496 6.996 21 6.375 21h-2.25A1.125 1.125 0 0 1 3 19.875v-6.75ZM9.75 8.625c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125v11.25c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 0 1-1.125-1.125V8.625ZM16.5 4.125c0-.621.504-1.125 1.125-1.125h2.25C20.496 3 21 3.504 21 4.125v15.75c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 0 1-1.125-1.125V4.125Z" />
+              </svg>
+            </div>
+            <h3 class="service-card__title">Gestão Financeira e Fiscal</h3>
+            <p class="service-card__desc">
+              Contas a pagar e receber, fluxo de caixa em tempo real, conciliação bancária e emissão descomplicada de NF-e, NFC-e e NFS-e sempre atualizada.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m20.25 7.5-.625 10.632a2.25 2.25 0 0 1-2.247 2.118H6.622a2.25 2.25 0 0 1-2.247-2.118L3.75 7.5M10 11.25h4M3.375 7.5h17.25c.621 0 1.125-.504 1.125-1.125v-1.5c0-.621-.504-1.125-1.125-1.125H3.375c-.621 0-1.125.504-1.125 1.125v1.5c0 .621.504 1.125 1.125 1.125Z" />
+              </svg>
+            </div>
+            <h3 class="service-card__title">Estoque e Compras Inteligentes</h3>
+            <p class="service-card__desc">
+              Acompanhe entradas, saídas, inventário, alertas de estoque mínimo e histórico de fornecedores para evitar perdas e comprar com mais margem.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" />
+              </svg>
+            </div>
+            <h3 class="service-card__title">Vendas, PDV e Força de Vendas</h3>
+            <p class="service-card__desc">
+              Frente de caixa ágil, orçamentos rápidos, pedidos externos sincronizados em tempo real e relatórios completos de faturamento e comissões.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M18 18.72a9.094 9.094 0 0 0 3.741-.479 3 3 0 0 0-4.682-2.72m.94 3.198.001.031c0 .225-.012.447-.037.666A11.944 11.944 0 0 1 12 21c-2.17 0-4.207-.576-5.963-1.584A6.062 6.062 0 0 1 6 18.719m12 0a5.971 5.971 0 0 0-.941-3.197m0 0A5.995 5.995 0 0 0 12 12.75a5.995 5.995 0 0 0-5.058 2.772m0 0a3 3 0 0 0-4.681 2.72 8.986 8.986 0 0 0 3.74.477m.94-3.197a5.971 5.971 0 0 0-.94 3.197M15 6.75a3 3 0 1 1-6 0 3 3 0 0 1 6 0Zm6 3a2.25 2.25 0 1 1-4.5 0 2.25 2.25 0 0 1 4.5 0Zm-13.5 0a2.25 2.25 0 1 1-4.5 0 2.25 2.25 0 0 1 4.5 0Z" />
+              </svg>
+            </div>
+            <h3 class="service-card__title">Implantação e Suporte Dedicado</h3>
+            <p class="service-card__desc">
+              Migração assistida de dados, treinamento prático para sua equipe e suporte técnico rápido via WhatsApp para sua operação nunca parar.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Photos / Gallery Section -->
+    <section class="section section--alt" id="fotos">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__eyebrow">Na Prática</span>
+          <h2 class="section__title">Tecnologia pensada para a rotina real</h2>
+          <p class="section__subtitle">
+            Do painel gerencial ao balcão e ao estoque — veja como nossas soluções trazem clareza e velocidade para o seu dia a dia.
+          </p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="photo-card" data-lightbox="assets/foto-erp-gestao.jpg" data-caption="Painel gerencial completo com indicadores financeiros e de desempenho em tempo real.">
+            <div class="photo-card__media">
+              <img src="assets/foto-erp-gestao.jpg" alt="Painel gerencial de software ERP em escritório moderno" loading="lazy" />
+            </div>
+            <figcaption class="photo-card__body">
+              <h3 class="photo-card__title">Indicadores em Tempo Real</h3>
+              <p class="photo-card__desc">Decisões rápidas com gráficos claros de vendas, caixa e resultados.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="photo-card" data-lightbox="assets/foto-pdv-estoque.jpg" data-caption="Controle ágil de estoque, movimentações e inventário na palma da mão.">
+            <div class="photo-card__media">
+              <img src="assets/foto-pdv-estoque.jpg" alt="Gestor conferindo estoque em tablet integrado ao ERP" loading="lazy" />
+            </div>
+            <figcaption class="photo-card__body">
+              <h3 class="photo-card__title">Estoque e Operação Conectados</h3>
+              <p class="photo-card__desc">Acompanhe produtos, entradas e saídas de onde você estiver.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="photo-card" data-lightbox="assets/foto-suporte-consultoria.jpg" data-caption="Atendimento próximo, implantação guiada e treinamento para toda a sua equipe.">
+            <div class="photo-card__media">
+              <img src="assets/foto-suporte-consultoria.jpg" alt="Equipe técnica realizando implantação e suporte consultivo" loading="lazy" />
+            </div>
+            <figcaption class="photo-card__body">
+              <h3 class="photo-card__title">Parceria e Suporte Especializado</h3>
+              <p class="photo-card__desc">Equipe pronta para implantar, treinar e acompanhar sua evolução.</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Schedule Visit Section -->
+    <section class="section" id="agendar">
+      <div class="container">
+        <div class="visit-layout">
+          <div class="visit-info">
+            <span class="section__eyebrow">Atendimento Personalizado</span>
+            <h2 class="section__title visit-info__title">Agende uma visita na sua empresa</h2>
+            <p class="visit-info__desc">
+              Quer ver na prática como o sistema ERP da WDTECH funciona no seu segmento?
+              Escolha o melhor dia e horário — nossa equipe vai até você ou faz uma apresentação online sem compromisso.
+            </p>
+
+            <ul class="visit-benefits">
+              <li>
+                <span class="visit-benefits__icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 0 1 2.25-2.25h13.5A2.25 2.25 0 0 1 21 7.5v11.25m-18 0A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75m-18 0v-7.5A2.25 2.25 0 0 1 5.25 9h13.5A2.25 2.25 0 0 1 21 11.25v7.5" />
+                  </svg>
+                </span>
+                <div>
+                  <strong>No seu tempo</strong>
+                  <span>Escolha data e horário que melhor se encaixam na sua rotina.</span>
+                </div>
+              </li>
+              <li>
+                <span class="visit-benefits__icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 21v-7.5a.75.75 0 0 1 .75-.75h3a.75.75 0 0 1 .75.75V21m-4.5 0H2.36m11.14 0H18m0 0h3.64m-1.39 0V9.349M3.75 21V9.349m0 0a3.001 3.001 0 0 0 3.75-.615A2.993 2.993 0 0 0 9.75 9.75c.896 0 1.7-.393 2.25-1.016a2.993 2.993 0 0 0 2.25 1.016c.896 0 1.7-.393 2.25-1.015a3.001 3.001 0 0 0 3.75.614m-16.5 0a3.004 3.004 0 0 1-.621-4.72l1.189-1.19A1.5 1.5 0 0 1 5.378 3h13.243a1.5 1.5 0 0 1 1.06.44l1.19 1.189a3 3 0 0 1-.621 4.72M6.75 18h3.75a.75.75 0 0 0 .75-.75V13.5a.75.75 0 0 0-.75-.75H6.75a.75.75 0 0 0-.75.75v3.75c0 .414.336.75.75.75Z" />
+                  </svg>
+                </span>
+                <div>
+                  <strong>Focado no seu ramo</strong>
+                  <span>Apresentação adaptada às rotinas e obrigações fiscais do seu comércio.</span>
+                </div>
+              </li>
+              <li>
+                <span class="visit-benefits__icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
+                  </svg>
+                </span>
+                <div>
+                  <strong>Confirmação rápida no WhatsApp</strong>
+                  <span>Os dados vão organizados direto para o nosso time confirmar sua visita.</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="visit-card">
+            <form class="visit-form" id="visitForm" novalidate>
+              <!-- Modalidade -->
+              <div class="form-group">
+                <span class="form-label">Tipo de atendimento</span>
+                <div class="mode-selector" role="radiogroup" aria-label="Tipo de atendimento">
+                  <label class="mode-option">
+                    <input type="radio" name="modalidade" value="Visita Presencial" checked />
+                    <span>Visita Presencial</span>
+                  </label>
+                  <label class="mode-option">
+                    <input type="radio" name="modalidade" value="Demonstração Online" />
+                    <span>Demonstração Online</span>
+                  </label>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="visitNome">Seu nome *</label>
+                  <input class="form-control" type="text" id="visitNome" name="nome" autocomplete="name" placeholder="Ex.: Carlos Silva" required />
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="visitEmpresa">Nome da empresa *</label>
+                  <input class="form-control" type="text" id="visitEmpresa" name="empresa" autocomplete="organization" placeholder="Ex.: Mercado Central" required />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="visitTelefone">WhatsApp / Telefone *</label>
+                  <input class="form-control" type="tel" id="visitTelefone" name="telefone" inputmode="tel" autocomplete="tel" placeholder="(34) 99999-9999" maxlength="15" required />
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="visitCidade">Cidade / UF *</label>
+                  <input class="form-control" type="text" id="visitCidade" name="cidade" autocomplete="address-level2" placeholder="Ex.: Uberlândia - MG" required />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="visitRamo">Ramo de comércio / atividade *</label>
+                <select class="form-control" id="visitRamo" name="ramo" required>
+                  <option value="" disabled selected>Selecione o ramo da sua empresa</option>
+                  <option value="Supermercado / Mercearia / Açougue">Supermercado / Mercearia / Açougue</option>
+                  <option value="Loja de Roupas / Calçados / Varejo">Loja de Roupas / Calçados / Varejo</option>
+                  <option value="Materiais de Construção / Ferragens">Materiais de Construção / Ferragens</option>
+                  <option value="Autopeças / Oficina Mecânica">Autopeças / Oficina Mecânica</option>
+                  <option value="Restaurante / Bar / Padaria / Delivery">Restaurante / Bar / Padaria / Delivery</option>
+                  <option value="Farmácia / Perfumaria / Cosméticos">Farmácia / Perfumaria / Cosméticos</option>
+                  <option value="Distribuidora / Atacado">Distribuidora / Atacado</option>
+                  <option value="Indústria / Fábrica">Indústria / Fábrica</option>
+                  <option value="Prestação de Serviços / Assistência Técnica">Prestação de Serviços / Assistência Técnica</option>
+                  <option value="Agropecuária / Pet Shop">Agropecuária / Pet Shop</option>
+                  <option value="Outro">Outro ramo</option>
+                </select>
+              </div>
+
+              <div class="form-group is-hidden" id="outroRamoGroup">
+                <label class="form-label" for="visitOutroRamo">Qual é o ramo de atividade? *</label>
+                <input class="form-control" type="text" id="visitOutroRamo" name="outroRamo" placeholder="Descreva o ramo da sua empresa" />
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="visitData">Data preferida *</label>
+                  <input class="form-control" type="date" id="visitData" name="data" required />
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="visitHora">Horário preferido *</label>
+                  <select class="form-control" id="visitHora" name="hora" required>
+                    <option value="" disabled selected>Escolha um horário</option>
+                    <option value="08:30">08:30</option>
+                    <option value="09:00">09:00</option>
+                    <option value="09:30">09:30</option>
+                    <option value="10:00">10:00</option>
+                    <option value="10:30">10:30</option>
+                    <option value="11:00">11:00</option>
+                    <option value="11:30">11:30</option>
+                    <option value="13:30">13:30</option>
+                    <option value="14:00">14:00</option>
+                    <option value="14:30">14:30</option>
+                    <option value="15:00">15:00</option>
+                    <option value="15:30">15:30</option>
+                    <option value="16:00">16:00</option>
+                    <option value="16:30">16:30</option>
+                    <option value="17:00">17:00</option>
+                    <option value="17:30">17:30</option>
+                    <option value="18:00">18:00</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="visitObs">Observações (opcional)</label>
+                <textarea class="form-control form-control--textarea" id="visitObs" name="observacoes" rows="3" placeholder="Ex.: Quantidade de caixas/usuários, necessidade de emissão de NF-e/NFC-e, controle de estoque..."></textarea>
+              </div>
+
+              <p class="form-feedback" id="visitFeedback" role="alert" aria-live="polite"></p>
+
+              <button type="submit" class="btn btn--whatsapp btn--lg visit-form__submit">
+                <svg class="icon-wa" viewBox="0 0 24 24" aria-hidden="true">
+                  <path fill="currentColor" d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.86 11.86 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.18-3.47-8.42ZM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.73.98 1-3.64-.23-.37a9.85 9.85 0 0 1-1.52-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.89 7c0 5.45-4.44 9.87-9.91 9.87Zm5.42-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.64-2.05-.17-.3-.02-.46.13-.61.13-.13.3-.35.44-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.87 1.22 3.07.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.08 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/>
+                </svg>
+                <span>Confirmar Agendamento no WhatsApp</span>
+              </button>
+            </form>
+
+            <!-- Confirmation Summary State -->
+            <div class="visit-summary is-hidden" id="visitSummary" aria-live="polite">
+              <div class="visit-summary__badge">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                </svg>
+              </div>
+              <h3 class="visit-summary__title">Agendamento encaminhado ao WhatsApp!</h3>
+              <p class="visit-summary__subtitle">
+                Abrimos o WhatsApp com os dados da sua visita prontos para envio. Caso não tenha aberto automaticamente, toque no botão abaixo:
+              </p>
+              <dl class="visit-summary__list" id="visitSummaryList"></dl>
+              <div class="visit-summary__actions">
+                <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp btn--lg" id="visitWhatsappLink">
+                  <svg class="icon-wa" viewBox="0 0 24 24" aria-hidden="true">
+                    <path fill="currentColor" d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.86 11.86 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.18-3.47-8.42ZM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.73.98 1-3.64-.23-.37a9.85 9.85 0 0 1-1.52-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.89 7c0 5.45-4.44 9.87-9.91 9.87Zm5.42-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.64-2.05-.17-.3-.02-.46.13-.61.13-.13.3-.35.44-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.87 1.22 3.07.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.08 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/>
+                  </svg>
+                  <span>Abrir WhatsApp Agora</span>
+                </a>
+                <button type="button" class="btn btn--ghost btn--lg" id="visitEditBtn">
+                  Alterar dados
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / WhatsApp CTA Section -->
+    <section class="section section--alt" id="contato">
+      <div class="container">
+        <div class="cta-banner">
+          <div class="cta-banner__content">
+            <span class="section__eyebrow">Fale Conosco</span>
+            <h2 class="cta-banner__title">Pronto para ter o controle da sua empresa nas mãos?</h2>
+            <p class="cta-banner__desc">
+              Chame nossa equipe no WhatsApp agora mesmo e agende uma demonstração gratuita do sistema ERP ideal para o seu negócio.
+            </p>
+            <div class="cta-banner__actions">
+              <a
+                href="https://wa.me/5534999732722?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20WDTECH%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20ERP."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn--whatsapp btn--lg"
+              >
+                <svg class="icon-wa" viewBox="0 0 24 24" aria-hidden="true">
+                  <path fill="currentColor" d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.86 11.86 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.18-3.47-8.42ZM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.73.98 1-3.64-.23-.37a9.85 9.85 0 0 1-1.52-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.89 7c0 5.45-4.44 9.87-9.91 9.87Zm5.42-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.64-2.05-.17-.3-.02-.46.13-.61.13-.13.3-.35.44-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.87 1.22 3.07.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.08 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/>
+                </svg>
+                <span>Chamar no WhatsApp — (34) 99973-2722</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="cta-banner__badge">
+            <img src="assets/logo-wd-erp.jpg" alt="WD ERP — A tecnologia em suas mãos" class="cta-banner__erp-logo" />
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <img src="assets/logo-wdtech-icon.png" alt="WDTECH" class="brand__icon brand__icon--sm" />
+        <div>
+          <strong>WDTECH</strong> — A tecnologia em suas mãos
+        </div>
+      </div>
+      <div class="footer__info">
+        <span>Softwares ERP para Empresas</span>
+        <span class="footer__sep">•</span>
+        <a href="https://wa.me/5534999732722" target="_blank" rel="noopener noreferrer">WhatsApp: (34) 99973-2722</a>
+      </div>
+      <p class="footer__copy">&copy; 2026 WDTECH. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a
+    href="https://wa.me/5534999732722?text=Ol%C3%A1!%20Gostaria%20de%20atendimento%20da%20WDTECH."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="wa-float"
+    aria-label="Falar com a WDTECH no WhatsApp"
+    title="Falar no WhatsApp (34) 99973-2722"
+  >
+    <svg class="icon-wa" viewBox="0 0 24 24" aria-hidden="true">
+      <path fill="currentColor" d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.86 11.86 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.18-3.47-8.42ZM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.73.98 1-3.64-.23-.37a9.85 9.85 0 0 1-1.52-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.89 7c0 5.45-4.44 9.87-9.91 9.87Zm5.42-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.64-2.05-.17-.3-.02-.46.13-.61.13-.13.3-.35.44-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.87 1.22 3.07.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.08 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/>
+    </svg>
+    <span class="wa-float__label">Fale Conosco</span>
+  </a>
+
+  <!-- Lightbox Modal for Gallery Photos -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true">
+    <button class="lightbox__close" id="lightboxClose" aria-label="Fechar imagem">&times;</button>
+    <div class="lightbox__content">
+      <img src="" alt="" id="lightboxImg" class="lightbox__img" />
+      <p id="lightboxCaption" class="lightbox__caption"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
