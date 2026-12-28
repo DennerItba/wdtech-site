@@ -248,4 +248,27 @@ document.addEventListener('DOMContentLoaded', () => {
       visitForm.classList.remove('is-hidden');
     });
   }
+
+  // Hide floating WhatsApp icon when sections that already have a dedicated WhatsApp CTA are in view
+  const waFloat = document.getElementById('waFloat');
+  const waCtaSections = [document.getElementById('agendar'), document.getElementById('contato')].filter(Boolean);
+
+  if (waFloat && waCtaSections.length > 0 && 'IntersectionObserver' in window) {
+    const visibleSections = new Set();
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            visibleSections.add(entry.target.id);
+          } else {
+            visibleSections.delete(entry.target.id);
+          }
+        });
+        waFloat.classList.toggle('wa-float--hidden', visibleSections.size > 0);
+      },
+      { threshold: 0.15 }
+    );
+
+    waCtaSections.forEach((section) => observer.observe(section));
+  }
 });

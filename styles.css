@@ -255,6 +255,18 @@ h1, h2, h3, .brand__name {
   font-size: 0.98rem;
 }
 
+.btn--brand {
+  background: var(--brand-gradient);
+  color: #ffffff;
+  box-shadow: 0 8px 26px rgba(0, 212, 255, 0.25);
+}
+
+.btn--brand:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 32px rgba(0, 212, 255, 0.38);
+  filter: brightness(1.06);
+}
+
 .btn--whatsapp {
   background: var(--whatsapp);
   color: #03150a;
@@ -1077,30 +1089,40 @@ input[type="date"].form-control {
   color: var(--text-muted);
 }
 
-/* Floating WhatsApp Button */
+/* Floating WhatsApp Button (compact icon, auto-hides on sections that already have WhatsApp CTA) */
 .wa-float {
   position: fixed;
   right: calc(20px + env(safe-area-inset-right, 0px));
   bottom: calc(20px + env(safe-area-inset-bottom, 0px));
   z-index: 60;
+  width: 56px;
+  height: 56px;
   display: inline-flex;
   align-items: center;
-  gap: 10px;
-  padding: 13px 18px;
-  border-radius: 999px;
+  justify-content: center;
+  border-radius: 50%;
   background: var(--whatsapp);
   color: #03150a;
-  font-family: 'Plus Jakarta Sans', sans-serif;
-  font-weight: 700;
-  font-size: 0.92rem;
-  box-shadow: 0 12px 32px rgba(37, 211, 102, 0.42);
-  transition: transform var(--transition), box-shadow var(--transition), background var(--transition);
+  box-shadow: 0 10px 28px rgba(37, 211, 102, 0.42);
+  transition: transform var(--transition), box-shadow var(--transition), background var(--transition), opacity 0.25s ease, visibility 0.25s ease;
+}
+
+.wa-float .icon-wa {
+  width: 26px;
+  height: 26px;
 }
 
 .wa-float:hover {
   background: var(--whatsapp-hover);
-  transform: translateY(-3px) scale(1.02);
-  box-shadow: 0 16px 38px rgba(37, 211, 102, 0.55);
+  transform: translateY(-3px) scale(1.04);
+  box-shadow: 0 14px 34px rgba(37, 211, 102, 0.55);
+}
+
+.wa-float--hidden {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translateY(12px) scale(0.9);
 }
 
 /* Lightbox */
@@ -1304,19 +1326,13 @@ input[type="date"].form-control {
   .wa-float {
     right: calc(16px + env(safe-area-inset-right, 0px));
     bottom: calc(16px + env(safe-area-inset-bottom, 0px));
-    width: 56px;
-    height: 56px;
-    padding: 0;
-    justify-content: center;
+    width: 52px;
+    height: 52px;
   }
 
   .wa-float .icon-wa {
-    width: 26px;
-    height: 26px;
-  }
-
-  .wa-float__label {
-    display: none;
+    width: 24px;
+    height: 24px;
   }
 }
 
