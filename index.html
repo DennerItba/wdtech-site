@@ -8,10 +8,10 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="WDTECH" />
   <title>WDTECH — A tecnologia em suas mãos | Software ERP para Empresas</title>
-  <meta name="description" content="WDTECH — A tecnologia em suas mãos. Softwares ERP completos para empresas, 100% prontos para as novas regras fiscais com IBS/CBS (Reforma Tributária): financeiro, fiscal, estoque, PDV e suporte dedicado." />
+  <meta name="description" content="WDTECH — A tecnologia em suas mãos. Softwares ERP completos para empresas, 100% prontos para IBS/CBS (Reforma Tributária) e integrados às máquinas de cartão POS: financeiro, fiscal, estoque, PDV e suporte dedicado." />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="WDTECH — A tecnologia em suas mãos | ERP Pronto para IBS/CBS" />
-  <meta property="og:description" content="Softwares ERP completos para empresas, já preparados para as novas regras fiscais com IBS/CBS: financeiro, emissão fiscal, estoque, PDV e agendamento de visita." />
+  <meta property="og:description" content="Softwares ERP completos para empresas, prontos para IBS/CBS e com integração às máquinas de cartão POS: financeiro, emissão fiscal, estoque, PDV e agendamento de visita." />
   <meta property="og:url" content="https://denneritba.github.io/wdtech-site/" />
   <meta property="og:image" content="https://denneritba.github.io/wdtech-site/assets/logo-wdtech.jpg" />
   <link rel="icon" type="image/png" href="assets/logo-wdtech-icon.png" />
@@ -138,6 +138,12 @@
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
               </svg>
+              <span>Integração com máquinas POS</span>
+            </div>
+            <div class="highlight-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
               <span>Suporte direto e humano</span>
             </div>
           </div>
@@ -195,15 +201,18 @@
             </p>
           </article>
 
-          <article class="service-card">
-            <div class="service-card__icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" />
-              </svg>
+          <article class="service-card service-card--featured">
+            <div class="service-card__top">
+              <div class="service-card__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 8.25h19.5M2.25 9h19.5m-16.5 5.25h6m-6 2.25h3m-3.75 3h15a2.25 2.25 0 0 0 2.25-2.25V6.75A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25v10.5A2.25 2.25 0 0 0 4.5 19.5Z" />
+                </svg>
+              </div>
+              <span class="service-card__tag">PDV • Máquinas POS</span>
             </div>
-            <h3 class="service-card__title">Vendas, PDV e Força de Vendas</h3>
+            <h3 class="service-card__title">Vendas, PDV e Máquinas de Cartão POS</h3>
             <p class="service-card__desc">
-              Frente de caixa ágil, orçamentos rápidos, pedidos externos sincronizados em tempo real e relatórios completos de faturamento e comissões.
+              Frente de caixa ágil com <strong>integração direta às máquinas de cartão POS</strong> (crédito, débito e Pix na maquininha), evitando erros de digitação, agilizando o recebimento com emissão automática de NFC-e, além de força de vendas e comissões.
             </p>
           </article>
 
@@ -441,7 +450,7 @@
 
               <div class="form-group">
                 <label class="form-label" for="visitObs">Observações (opcional)</label>
-                <textarea class="form-control form-control--textarea" id="visitObs" name="observacoes" rows="3" placeholder="Ex.: Quantidade de caixas/usuários, emissão de NF-e/NFC-e com IBS/CBS, controle de estoque..."></textarea>
+                <textarea class="form-control form-control--textarea" id="visitObs" name="observacoes" rows="3" placeholder="Ex.: Quantidade de caixas/usuários, máquinas de cartão POS, emissão de NF-e/NFC-e com IBS/CBS..."></textarea>
               </div>
 
               <p class="form-feedback" id="visitFeedback" role="alert" aria-live="polite"></p>
